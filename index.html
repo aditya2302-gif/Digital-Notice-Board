@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Digital Notice Board</title>
+  <link rel="stylesheet" href="./css/style.css">
+  <script src="./js/app.js" defer></script>
+</head>
+<body>
+<header>
+  <div>
+    <h1>📢 Digital Notice Board</h1>
+    <p>College announcements in one place</p>
+  </div>
+  <a class="admin-link" href="admin.html">Admin Panel</a>
+</header>
+
+<main>
+  <section class="controls">
+    <input
+      id="search"
+      type="text"
+      placeholder="Search announcements..."
+      aria-label="Search announcements"
+    >
+
+    <select id="category" aria-label="Filter by category">
+      <option value="All">All Categories</option>
+      <option value="Academic">Academic</option>
+      <option value="Events">Events</option>
+      <option value="Placement">Placement</option>
+      <option value="General">General</option>
+    </select>
+  </section>
+
+  <section id="notices" class="notice-grid" aria-live="polite"></section>
+</main>
+
+<footer>
+  <p>Digital Notice Board • Java FSD Mini Project</p>
+</footer>
+
+<script src="./js/app.js" defer></script>
+</body>
+</html>

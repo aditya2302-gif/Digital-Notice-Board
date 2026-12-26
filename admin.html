@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Panel | Digital Notice Board</title>
+  <link rel="stylesheet" href="./css/style.css">
+  <script src="./js/app.js" defer></script>
+</head>
+<body>
+<header>
+  <div>
+    <h1>⚙️ Admin Panel</h1>
+    <p>Add and manage announcements</p>
+  </div>
+  <a href="index.html">View Notice Board</a>
+</header>
+
+<main>
+  <section>
+    <h2>Add Announcement</h2>
+
+    <form id="notice-form">
+      <label for="title">Title</label>
+      <input id="title" name="title" type="text" required>
+
+      <label for="description">Description</label>
+      <textarea id="description" name="description" rows="5" required></textarea>
+
+      <label for="category">Category</label>
+      <select id="category" name="category" required>
+        <option value="Academic">Academic</option>
+        <option value="Events">Events</option>
+        <option value="Placement">Placement</option>
+        <option value="General">General</option>
+      </select>
+
+      <label for="date">Date</label>
+      <input id="date" name="date" type="date" required>
+
+      <label>
+        <input id="pinned" name="pinned" type="checkbox">
+        Pin this important notice
+      </label>
+
+      <button type="submit">Add Notice</button>
+    </form>
+  </section>
+
+  <section>
+    <h2>Manage Notices</h2>
+    <div id="admin-notices"></div>
+  </section>
+</main>
+
+<script src="./js/app.js"></script>
+</body>
+</html>
